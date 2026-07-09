@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Barraquinha de Delícias</title>
+  <meta name="description" content="Cardápio da Barraquinha de Delícias — sobremesas, bebidas, combos e pratinhos. Atendimento a partir das 18:00." />
+
+  <style>
+    :root{
+      --bg:#2d1b0f;
+      --card:#3b2416;
+      --muted:#eae2d8;
+      --accent:#ffd54f;
+      --price:#ffcc00;
+      --heading-bg:#8b0000;
+      --radius:12px;
+      --container-max:720px;
+      font-size:16px;
+    }
+
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{
+      margin:0;
+      background:var(--bg);
+      color:var(--muted);
+      font-family: "Segoe UI", Roboto, Arial, Helvetica, sans-serif;
+      line-height:1.4;
+      -webkit-font-smoothing:antialiased;
+      -moz-osx-font-smoothing:grayscale;
+      padding:20px;
+    }
+
+    a.skip-link{
+      position: absolute;
+      left: -999px;
+      top: auto;
+      width: 1px;
+      height: 1px;
+      overflow: hidden;
+    }
+    a.skip-link:focus{
+      left: 10px;
+      top: 10px;
+      width: auto;
+      height: auto;
+      padding: 8px 12px;
+      background:#fff;
+      color:#000;
+      z-index:1000;
+      border-radius:4px;
+    }
+
+    .container{
+      max-width:var(--container-max);
+      margin:0 auto;
+      background:var(--card);
+      padding:22px;
+      border-radius:var(--radius);
+      box-shadow: 0 6px 18px rgba(0,0,0,0.45);
+    }
+
+    header{
+      text-align:center;
+      margin-bottom:12px;
+    }
+
+    h1{
+      margin:0;
+      font-size:1.6rem;
+      color:var(--accent);
+      display:flex;
+      gap:.5rem;
+      align-items:center;
+      justify-content:center;
+    }
+
+    h2{
+      margin:18px 0 8px;
+      font-size:1.05rem;
+      background:var(--heading-bg);
+      color:#fff;
+      padding:8px 12px;
+      border-radius:8px;
+    }
+
+    .menu-section{
+      padding:6px 0 12px;
+    }
+
+    .list{
+      margin:0;
+      padding:0;
+      list-style:none;
+    }
+
+    .item{
+      display:flex;
+      justify-content:space-between;
+      gap:12px;
+      padding:10px 0;
+      border-bottom:1px solid rgba(255,255,255,0.06);
+      align-items:center;
+    }
+
+    .item .name{
+      flex:1;
+      min-width:0;
+      color:var(--muted);
+      font-weight:600;
+      overflow:hidden;
+      text-overflow:ellipsis;
+      white-space:nowrap;
+    }
+
+    .price{
+      color:var(--price);
+      font-weight:700;
+      margin-left:12px;
+      flex-shrink:0;
+    }
+
+    .extras{
+      margin:10px 0 0 0;
+      padding-left:16px;
+      color:#f5e6d8;
+      font-size:.95rem;
+    }
+
+    address{
+      font-style:normal;
+      color:#f3eadc;
+      line-height:1.3;
+      text-align:center;
+    }
+
+    .footer{
+      text-align:center;
+      margin-top:18px;
+      font-size:0.98rem;
+      color:#f3eadc;
+    }
+
+    @media (max-width:480px){
+      .container{padding:16px}
+      h1{font-size:1.3rem}
+      .item{padding:8px 0}
+      .price{font-size:.95rem}
+    }
+  </style>
+</head>
+<body>
+  <a href="#main" class="skip-link">Ir para o conteúdo</a>
+
+  <div class="container" role="region" aria-label="Cardápio da Barraquinha de Delícias">
+    <header>
+      <h1>🍔 Barraquinha de Delícias 🍰</h1>
+    </header>
+
+    <main id="main" tabindex="-1">
+      <section class="menu-section" aria-labelledby="sobremesas">
+        <h2 id="sobremesas">🍰 Sobremesas</h2>
+        <ul class="list" role="list">
+          <li class="item"><span class="name">Bolo de Pote</span><span class="price" aria-label="Doze reais">R$ 12,00</span></li>
+          <li class="item"><span class="name">Mousse</span><span class="price" aria-label="Sete reais">R$ 7,00</span></li>
+          <li class="item"><span class="name">Canjiquinha</span><span class="price" aria-label="Sete reais">R$ 7,00</span></li>
+          <li class="item"><span class="name">Bolo de Milho com Cobertura de Chocolate</span><span class="price" aria-label="Sete reais">R$ 7,00</span></li>
+        </ul>
+      </section>
+
+      <section class="menu-section" aria-labelledby="bebidas">
+        <h2 id="bebidas">🥤 Bebidas</h2>
+        <ul class="list" role="list">
+          <li class="item"><span class="name">Mini PET</span><span class="price" aria-label="Cinco reais">R$ 5,00</span></li>
+          <li class="item"><span class="name">Kuat (lata)</span><span class="price" aria-label="Seis reais">R$ 6,00</span></li>
+          <li class="item"><span class="name">Coca‑Cola (lata)</span><span class="price" aria-label="Sete reais">R$ 7,00</span></li>
+          <li class="item"><span class="name">Batidinha de Maracujá</span><span class="price" aria-label="Dez reais">R$ 10,00</span></li>
+          <li class="item"><span class="name">Combo 3 Itaipavas</span><span class="price" aria-label="Doze reais">R$ 12,00</span></li>
+          <li class="item"><span class="name">Itaipava (unidade)</span><span class="price" aria-label="Cinco reais e cinquenta centavos">R$ 5,50</span></li>
+        </ul>
+      </section>
+
+      <section class="menu-section" aria-labelledby="combos">
+        <h2 id="combos">🌭 Combos</h2>
+        <ul class="list" role="list">
+          <li class="item"><span class="name">Hot Dog + Suco</span><span class="price" aria-label="Dez reais">R$ 10,00</span></li>
+        </ul>
+      </section>
+
+      <section class="menu-section" aria-labelledby="pratinhos">
+        <h2 id="pratinhos">🍛 Pratinhos</h2>
+        <ul class="list" role="list">
+          <li class="item"><span class="name">Pratinhos (a partir de)</span><span class="price" aria-label="Doze reais">R$ 12,00</span></li>
+        </ul>
+
+        <ul class="extras" aria-label="Opções de acompanhamento">
+          <li>✔ Vatapá</li>
+          <li>✔ Creme de Galinha</li>
+          <li>✔ Arroz</li>
+          <li>✔ Farofa</li>
+          <li>✔ Calabresa Acebolada</li>
+        </ul>
+      </section>
+    </main>
+
+    <footer class="footer" aria-labelledby="localizacao">
+      <h2 id="localizacao" style="display:none">Localização e horário</h2>
+      <address>
+        📍 Rua Porto Príncipe, 823<br>
+        Parque Santa Rosa
+      </address>
+
+      <p style="margin-top:8px;">🕕 Atendimento a partir das <time datetime="18:00">18:00</time></p>
+    </footer>
+  </div>
+</body>
+</html>
